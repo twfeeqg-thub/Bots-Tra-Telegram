@@ -1,0 +1,8 @@
+{
+  "name": "مراقب مهام البوتات والمنصات",
+  "description": "تطبيق ويب تقدمي يعمل دون إنترنت لمتابعة مهام البوتات، التنبيهات المجدولة يدوياً، السحوبات، والأرباح.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
